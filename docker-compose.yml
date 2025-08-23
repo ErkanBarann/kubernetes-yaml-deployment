@@ -38,7 +38,7 @@ services:
     image: nginx
     container_name: nginx-container
     environment:
-      - DOMAIN_NAME=techprodevops.com
+      - DOMAIN_NAME=erkanbaran.me
     depends_on:
       - app
     volumes:

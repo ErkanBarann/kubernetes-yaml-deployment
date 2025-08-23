@@ -8,7 +8,7 @@ metadata:
 spec:
   ingressClassName: nginx
   rules:
-    - host: www.techprodevops.com
+    - host: rentalapp.erkanbaran.me
       http:
         paths:
           - path: /
