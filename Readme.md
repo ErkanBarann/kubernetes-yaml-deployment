@@ -1,6 +1,6 @@
 # Kubernetes Deployment: Flask App with MySQL and NGINX Ingress
 
-This project demonstrates the Kubernetes-based deployment of a containerized Flask web application, backed by a MySQL database and exposed via an NGINX Ingress Controller. It is designed to transition a typical multi-container application from Docker Compose to a modular, production-grade Kubernetes setup using declarative YAML manifests.
+This project demonstrates the Kubernetes-based deployment of a containerized Flask web application, backed by a MySQL database and exposed via an NGINX Ingress Controller. It is designed to transition a typical multi-container application from Docker Compose to a modular Kubernetes setup using declarative YAML manifests.
 
 ---
 
